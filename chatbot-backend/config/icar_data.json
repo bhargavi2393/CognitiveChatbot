@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "source": ["International Cognitive Ability Resource (ICAR)"],
+    "researcher": ["personality-project"],
+    "extraction_date": ["2026-04-27"],
+    "version": ["1.1"],
+    "notes": ["Questions and images from ICAR. Integrated exactly 16 questions with images for the chatbot."]
+  },
+  "assessmentType": ["IQ"],
+  "totalQuestions": [16],
+  "questions": [
+    {
+      "id": ["vr04"],
+      "type": ["verbal"],
+      "category": ["verbal_reasoning"],
+      "stem": ["What number is one fifth of one fourth of one ninth of 900?"],
+      "options": ["2", "4", "5", "7"],
+      "correctAnswer": ["B"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["verbal_reasoning"]
+    },
+    {
+      "id": ["vr16"],
+      "type": ["verbal"],
+      "category": ["verbal_reasoning"],
+      "stem": ["Zach is taller than Matt and Richard is shorter than Zach. Which of the following statements would be most accurate?"],
+      "options": ["Richard is taller than Matt", "Richard is shorter than Matt", "Richard is as tall as Matt", "It's impossible to tell"],
+      "correctAnswer": ["D"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["verbal_reasoning"]
+    },
+    {
+      "id": ["vr17"],
+      "type": ["verbal"],
+      "category": ["verbal_reasoning"],
+      "stem": ["Joshua is 12 years old and his sister is three times as old as he. When Joshua is 23 years old, how old will his sister be?"],
+      "options": ["35", "39", "47", "53"],
+      "correctAnswer": ["C"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["verbal_reasoning"]
+    },
+    {
+      "id": ["vr19"],
+      "type": ["verbal"],
+      "category": ["verbal_reasoning"],
+      "stem": ["If the day after tomorrow is two days before Thursday then what day is it today?"],
+      "options": ["Friday", "Monday", "Wednesday", "Sunday"],
+      "correctAnswer": ["D"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["verbal_reasoning"]
+    },
+    {
+      "id": ["ln07"],
+      "type": ["numerical"],
+      "category": ["number_series"],
+      "stem": ["In the following alphanumeric series, what letter comes next? K N P S U"],
+      "options": ["S", "T", "V", "X"],
+      "correctAnswer": ["B"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["numerical_reasoning"]
+    },
+    {
+      "id": ["ln33"],
+      "type": ["numerical"],
+      "category": ["number_series"],
+      "stem": ["In the following alphanumeric series, what letter comes next? V Q M J H"],
+      "options": ["F", "G", "H", "I"],
+      "correctAnswer": ["D"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["numerical_reasoning"]
+    },
+    {
+      "id": ["ln34"],
+      "type": ["numerical"],
+      "category": ["number_series"],
+      "stem": ["In the following alphanumeric series, what letter comes next? I J L O S"],
+      "options": ["T", "U", "V", "X"],
+      "correctAnswer": ["A"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["numerical_reasoning"]
+    },
+    {
+      "id": ["ln58"],
+      "type": ["numerical"],
+      "category": ["letter_series"],
+      "stem": ["In the following alphanumeric series, what letter comes next? Q S N P L"],
+      "options": ["J", "H", "I", "N"],
+      "correctAnswer": ["A"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["numerical_reasoning"]
+    },
+    {
+      "id": ["mx45"],
+      "type": ["matrix"],
+      "category": ["matrix_reasoning"],
+      "stem": ["Please indicate which is the best answer to complete the figure below."],
+      "imageUrl": ["/images/mx45.jpeg"],
+      "options": ["A", "B", "C", "D"],
+      "correctAnswer": ["C"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    },
+    {
+      "id": ["mx46"],
+      "type": ["matrix"],
+      "category": ["matrix_reasoning"],
+      "stem": ["Please indicate which is the best answer to complete the figure below."],
+      "imageUrl": ["/images/mx46.jpeg"],
+      "options": ["A", "B", "C", "D"],
+      "correctAnswer": ["C"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    },
+    {
+      "id": ["mx47"],
+      "type": ["matrix"],
+      "category": ["matrix_reasoning"],
+      "stem": ["Please indicate which is the best answer to complete the figure below."],
+      "imageUrl": ["/images/mx47.jpeg"],
+      "options": ["A", "B", "C", "D"],
+      "correctAnswer": ["B"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    },
+    {
+      "id": ["mx55"],
+      "type": ["matrix"],
+      "category": ["matrix_reasoning"],
+      "stem": ["Please indicate which is the best answer to complete the figure below."],
+      "imageUrl": ["/images/mx55.jpeg"],
+      "options": ["B", "D", "E", "F"],
+      "correctAnswer": ["C"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    },
+    {
+      "id": ["r3dc"],
+      "type": ["matrix"],
+      "category": ["3d_rotation"],
+      "stem": ["All the cubes below have a different image on each side. Select the choice that could represent a rotation of the cube labeled X."],
+      "imageUrl": ["/images/r3dc.jpeg"],
+      "options": ["A", "D", "E", "H"],
+      "correctAnswer": ["D"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    },
+    {
+      "id": ["r3dj"],
+      "type": ["matrix"],
+      "category": ["3d_rotation"],
+      "stem": ["All the cubes below have a different image on each side. Select the choice that could represent a rotation of the cube labeled X."],
+      "imageUrl": ["/images/r3dj.jpeg"],
+      "options": ["A", "B", "C", "D"],
+      "correctAnswer": ["A"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    },
+    {
+      "id": ["r3dp"],
+      "type": ["matrix"],
+      "category": ["3d_rotation"],
+      "stem": ["All the cubes below have a different image on each side. Select the choice that could represent a rotation of the cube labeled X."],
+      "imageUrl": ["/images/r3dp.jpeg"],
+      "options": ["A", "B", "C", "D"],
+      "correctAnswer": ["D"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    },
+    {
+      "id": ["r3dr"],
+      "type": ["matrix"],
+      "category": ["3d_rotation"],
+      "stem": ["All the cubes below have a different image on each side. Select the choice that could represent a rotation of the cube labeled X."],
+      "imageUrl": ["/images/r3dr.jpeg"],
+      "options": ["A", "C", "E", "G"],
+      "correctAnswer": ["A"],
+      "difficulty": ["medium"],
+      "timeLimit": [60],
+      "cognitive_domain": ["visual_spatial"]
+    }
+  ]
+}

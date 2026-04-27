@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+
+# Environment Variables (CRITICAL: Do not upload these)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+chatbot-backend/.env
+
+# Production Builds
+build/
+dist/
+out/
+.next/
+
+# Expo / Mobile specific
+mobile_app/.expo/
+mobile_app/*.jks
+mobile_app/*.p8
+mobile_app/*.p12
+mobile_app/*.key
+mobile_app/*.mobileprovision
+mobile_app/web-build/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git artifacts (in case of nested repos)
+.git/
+!/.git/

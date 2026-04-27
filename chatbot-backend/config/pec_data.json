@@ -1,0 +1,436 @@
+{
+  "metadata": {
+    "source": "Profile of Emotional Competence (PEC)",
+    "researcher": "Brasseur S, Grégoire J, Bourdu R, Mikolajczak M (2013)",
+    "extraction_date": "2024-01-09",
+    "version": "1.0",
+    "notes": "50-item EQ assessment measuring 10 subscales, 5 dimensions, and 2 macro-factors. Scoring key available at moira.mikolajczak@uclouvain.be"
+  },
+  "assessmentType": "EQ",
+  "totalQuestions": 50,
+  "subscales": {
+    "identification_self": "Identification of one's own emotions",
+    "identification_others": "Identification of others' emotions",
+    "use_decision_making": "Use of emotions in decision-making",
+    "regulation_self": "Regulation of one's own emotions",
+    "regulation_others": "Regulation of others' emotions",
+    "self_motivation": "Self-motivation",
+    "empathy": "Empathy",
+    "social_skills": "Social skills",
+    "emotional_expressivity": "Emotional expressivity",
+    "emotional_awareness": "Emotional awareness"
+  },
+  "dimensions": {
+    "identification": ["identification_self", "identification_others"],
+    "understanding": ["use_decision_making", "empathy", "emotional_awareness"],
+    "expression": ["emotional_expressivity"],
+    "regulation": ["regulation_self", "regulation_others"],
+    "utilization": ["self_motivation", "social_skills"]
+  },
+  "factors": {
+    "intrapersonal": ["identification_self", "use_decision_making", "regulation_self", "self_motivation", "emotional_expressivity", "emotional_awareness"],
+    "interpersonal": ["identification_others", "regulation_others", "empathy", "social_skills"]
+  },
+  "questions": [
+    {
+      "id": "eq1",
+      "type": "scenario",
+      "category": "identification_self",
+      "stem": "As my emotions arise I don't understand where they come from.",
+      "dimension": "Identification",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq2",
+      "type": "scenario",
+      "category": "identification_self",
+      "stem": "I don't always understand why I respond in the way I do.",
+      "dimension": "Identification",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq3",
+      "type": "scenario",
+      "category": "identification_self",
+      "stem": "When I feel good, I can easily tell whether it is due to being proud of myself, happy or relaxed.",
+      "dimension": "Identification",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq4",
+      "type": "scenario",
+      "category": "identification_self",
+      "stem": "When I am feeling low, I easily make a link between my feelings and a situation that affected me.",
+      "dimension": "Identification",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq5",
+      "type": "scenario",
+      "category": "identification_self",
+      "stem": "When I am touched by something, I immediately know what I feel.",
+      "dimension": "Identification",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq6",
+      "type": "scenario",
+      "category": "identification_others",
+      "stem": "I can tell whether a person is angry, sad or happy even if they don't talk to me.",
+      "dimension": "Identification",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq7",
+      "type": "scenario",
+      "category": "identification_others",
+      "stem": "I can easily explain the emotional responses of the people around me.",
+      "dimension": "Identification",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq8",
+      "type": "scenario",
+      "category": "identification_others",
+      "stem": "Most of the time I understand why people feel the way they do.",
+      "dimension": "Identification",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq9",
+      "type": "scenario",
+      "category": "identification_others",
+      "stem": "I do not understand why the people around me respond the way they do.",
+      "dimension": "Identification",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq10",
+      "type": "scenario",
+      "category": "identification_others",
+      "stem": "I am good at sensing what others are feeling.",
+      "dimension": "Identification",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq11",
+      "type": "scenario",
+      "category": "use_decision_making",
+      "stem": "I never base my personal life choices on my emotions.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq12",
+      "type": "scenario",
+      "category": "use_decision_making",
+      "stem": "During an argument I do not know whether I am angry or sad.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq13",
+      "type": "scenario",
+      "category": "use_decision_making",
+      "stem": "I use my feelings to improve my choices in life.",
+      "dimension": "Understanding",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq14",
+      "type": "scenario",
+      "category": "use_decision_making",
+      "stem": "My emotions inform me about changes I should make in my life.",
+      "dimension": "Understanding",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq15",
+      "type": "scenario",
+      "category": "use_decision_making",
+      "stem": "My feelings help me to focus on what is important to me.",
+      "dimension": "Understanding",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq16",
+      "type": "scenario",
+      "category": "regulation_self",
+      "stem": "I easily manage to calm myself down after a difficult experience.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq17",
+      "type": "scenario",
+      "category": "regulation_self",
+      "stem": "When I am sad, I find it easy to cheer myself up.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq18",
+      "type": "scenario",
+      "category": "regulation_self",
+      "stem": "I find it difficult to handle my emotions.",
+      "dimension": "Regulation",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq19",
+      "type": "scenario",
+      "category": "regulation_self",
+      "stem": "When I am angry, I find it easy to calm myself down.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq20",
+      "type": "scenario",
+      "category": "regulation_self",
+      "stem": "In a stressful situation I usually think in a way that helps me stay calm.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq21",
+      "type": "scenario",
+      "category": "regulation_others",
+      "stem": "I can easily get what I want from others.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq22",
+      "type": "scenario",
+      "category": "regulation_others",
+      "stem": "I know what to do to motivate people.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq23",
+      "type": "scenario",
+      "category": "regulation_others",
+      "stem": "I am good at lifting other people's spirits.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq24",
+      "type": "scenario",
+      "category": "regulation_others",
+      "stem": "I am usually able to influence the way other people feel.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq25",
+      "type": "scenario",
+      "category": "regulation_others",
+      "stem": "When I see someone who is stressed or anxious, I can easily calm them down.",
+      "dimension": "Regulation",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq26",
+      "type": "scenario",
+      "category": "self_motivation",
+      "stem": "I try to learn from difficult situations or emotions.",
+      "dimension": "Utilization",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq27",
+      "type": "scenario",
+      "category": "self_motivation",
+      "stem": "I use my emotions to guide my decisions.",
+      "dimension": "Utilization",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq28",
+      "type": "scenario",
+      "category": "self_motivation",
+      "stem": "If I wanted, I could easily influence other people's emotions to achieve what I want.",
+      "dimension": "Utilization",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq29",
+      "type": "scenario",
+      "category": "self_motivation",
+      "stem": "I know what to do to win people over to my cause.",
+      "dimension": "Utilization",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq30",
+      "type": "scenario",
+      "category": "self_motivation",
+      "stem": "If I wanted, I could easily make someone feel uneasy.",
+      "dimension": "Utilization",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq31",
+      "type": "scenario",
+      "category": "empathy",
+      "stem": "Other people tend to confide in me about personal issues.",
+      "dimension": "Understanding",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq32",
+      "type": "scenario",
+      "category": "empathy",
+      "stem": "I find it difficult to listen to people who are complaining.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq33",
+      "type": "scenario",
+      "category": "empathy",
+      "stem": "I feel uncomfortable if people tell me about their problems, so I try to avoid it.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq34",
+      "type": "scenario",
+      "category": "empathy",
+      "stem": "Other people tell me I make a good confidant.",
+      "dimension": "Understanding",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq35",
+      "type": "scenario",
+      "category": "empathy",
+      "stem": "I feel uneasy when other people tell me about something that is difficult for them.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq36",
+      "type": "scenario",
+      "category": "social_skills",
+      "stem": "When I am confronted with an angry person, I can easily calm them down.",
+      "dimension": "Utilization",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq37",
+      "type": "scenario",
+      "category": "social_skills",
+      "stem": "If someone came to me in tears, I would not know what to do.",
+      "dimension": "Utilization",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq38",
+      "type": "scenario",
+      "category": "social_skills",
+      "stem": "I can effectively manage both positive and negative emotions.",
+      "dimension": "Utilization",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq39",
+      "type": "scenario",
+      "category": "social_skills",
+      "stem": "I often take the wrong attitude to people because I was not aware of their emotional state.",
+      "dimension": "Utilization",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq40",
+      "type": "scenario",
+      "category": "social_skills",
+      "stem": "I find it difficult to establish a link between a person's response and their personal circumstances.",
+      "dimension": "Utilization",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq41",
+      "type": "scenario",
+      "category": "emotional_expressivity",
+      "stem": "I am good at describing my feelings.",
+      "dimension": "Expression",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq42",
+      "type": "scenario",
+      "category": "emotional_expressivity",
+      "stem": "If I dislike something, I manage to say so in a calm manner.",
+      "dimension": "Expression",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq43",
+      "type": "scenario",
+      "category": "emotional_expressivity",
+      "stem": "The people around me tell me I don't express my feelings openly.",
+      "dimension": "Expression",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq44",
+      "type": "scenario",
+      "category": "emotional_expressivity",
+      "stem": "Others don't accept the way I express my emotions.",
+      "dimension": "Expression",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq45",
+      "type": "scenario",
+      "category": "emotional_expressivity",
+      "stem": "I am comfortable expressing my emotions to others.",
+      "dimension": "Expression",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq46",
+      "type": "scenario",
+      "category": "emotional_awareness",
+      "stem": "I am aware of my emotions as soon as they arise.",
+      "dimension": "Understanding",
+      "scoring": "normal"
+    },
+    {
+      "id": "eq47",
+      "type": "scenario",
+      "category": "emotional_awareness",
+      "stem": "When I am feeling low, I find it difficult to know exactly what kind of emotion it is I am feeling.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq48",
+      "type": "scenario",
+      "category": "emotional_awareness",
+      "stem": "If I don't always understand why I am stressed.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq49",
+      "type": "scenario",
+      "category": "emotional_awareness",
+      "stem": "When I am sad, I often don't know why.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    },
+    {
+      "id": "eq50",
+      "type": "scenario",
+      "category": "emotional_awareness",
+      "stem": "Quite often I am not aware of people's emotional state.",
+      "dimension": "Understanding",
+      "scoring": "reverse"
+    }
+  ]
+}
